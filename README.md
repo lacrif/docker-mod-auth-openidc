@@ -1,5 +1,3 @@
-# docker-php-fpm-alpine
-
 # Easy installation of library in official PHP Docker images
 
 This repository contains a library that can be used to easily install a PHP extension inside the [official PHP Docker images](https://hub.docker.com/_/php/).
